@@ -62,7 +62,7 @@ app.use(cors({
     'http://localhost:5174',
     'http://127.0.0.1:5173',
     'http://127.0.0.1:3000',
-    https://whiteboard-k92o.vercel.app,
+    'https://whiteboard-k92o.vercel.app',
   ],
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
